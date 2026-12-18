@@ -1,0 +1,6 @@
+{
+  "name": "আয়পথ — ইনকাম সাইট শেয়ারিং হাব",
+  "description": "এটাতে শুধু WhatsApp নাম্বার দিয়ে ইনকাম করার সাইট শেয়ার করা হয়।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
